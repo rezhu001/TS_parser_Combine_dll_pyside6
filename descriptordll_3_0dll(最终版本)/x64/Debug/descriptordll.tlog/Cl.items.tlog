@@ -1,0 +1,13 @@
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\cJSON.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\cJSON.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\main.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\main.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\test.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\test.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_CAT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_CAT.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_CRC.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_CRC.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_EIT.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT_0X50.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_EIT_0X50.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_NIT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_NIT.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PAT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_PAT.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PMT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_PMT.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_public.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_SDT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_SDT.obj
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_TDT.c;G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\TS_TDT.obj

@@ -1,0 +1,6 @@
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Release\descriptordll.exe
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll_1_0dll\x64\Release\descriptordll.dll
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll_1_1dll\x64\Release\descriptordll.dll
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll_1_2dll(增加最后的描述子)\x64\Release\descriptordll.dll
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll_1_2dll(增加最后的描述子) - 副本\x64\Release\descriptordll.dll
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll_3_0dll(最终版本)\x64\Release\descriptordll.dll

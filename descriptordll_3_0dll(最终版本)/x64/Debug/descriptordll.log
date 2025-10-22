@@ -1,0 +1,57 @@
+﻿  cJSON.c
+  main.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\main.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\test.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PAT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PMT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  test.c
+  TS_CAT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_CAT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_CAT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_CRC.c
+  TS_EIT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT_0X50.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_EIT_0X50.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT_0X50.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT_0X50.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_NIT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_NIT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_NIT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_PAT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PAT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PAT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_PMT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PMT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PMT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_public.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PAT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_PMT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_CAT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_NIT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_SDT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_TDT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_EIT_0X50.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_SDT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_SDT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_SDT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  TS_TDT.c
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_TDT.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_TDT.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\TS_public.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  正在生成代码...
+    正在创建库 G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\descriptordll.lib 和对象 G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\descriptordll.exp
+  descriptordll.vcxproj -> G:\TS_parser_Combine_dll_pyside6\descriptor\descriptordll\x64\Debug\descriptordll.exe
